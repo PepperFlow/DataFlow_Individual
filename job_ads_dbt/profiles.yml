@@ -1,0 +1,7 @@
+job_ads_profile:
+  target: dev
+  outputs:
+    dev:
+      type: duckdb
+      path: "{{ env_var('DUCKDB_PATH', '../job_ads_pipeline.duckdb') }}"
+      schema: main

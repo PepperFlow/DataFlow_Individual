@@ -1,0 +1,29 @@
+Running with dbt=1.10.13
+Registered adapter: duckdb=1.9.6
+Unable to do partial parsing because profile has changed
+Found 5 models, 3 data tests, 3 sources, 444 macros
+
+Concurrency: 1 threads (target='dev')
+
+1 of 8 START sql view model main.stg_job_ads ................................... [RUN]
+1 of 8 OK created sql view model main.stg_job_ads .............................. [[32mOK[0m in 0.04s]
+2 of 8 START test not_null_stg_job_ads_job_id .................................. [RUN]
+2 of 8 PASS not_null_stg_job_ads_job_id ........................................ [[32mPASS[0m in 0.02s]
+3 of 8 START test not_null_stg_job_ads_title ................................... [RUN]
+3 of 8 PASS not_null_stg_job_ads_title ......................................... [[32mPASS[0m in 0.01s]
+4 of 8 START test unique_stg_job_ads_job_id .................................... [RUN]
+4 of 8 PASS unique_stg_job_ads_job_id .......................................... [[32mPASS[0m in 0.01s]
+5 of 8 START sql view model main.dim_employer .................................. [RUN]
+5 of 8 OK created sql view model main.dim_employer ............................. [[32mOK[0m in 0.02s]
+6 of 8 START sql view model main.dim_location .................................. [RUN]
+6 of 8 OK created sql view model main.dim_location ............................. [[32mOK[0m in 0.06s]
+7 of 8 START sql view model main.dim_occupation ................................ [RUN]
+7 of 8 OK created sql view model main.dim_occupation ........................... [[32mOK[0m in 0.02s]
+8 of 8 START sql view model main.fact_job_ads .................................. [RUN]
+8 of 8 OK created sql view model main.fact_job_ads ............................. [[32mOK[0m in 0.02s]
+
+Finished running 3 data tests, 5 view models in 0 hours 0 minutes and 0.28 seconds (0.28s).
+
+[32mCompleted successfully[0m
+
+Done. PASS=8 WARN=0 ERROR=0 SKIP=0 NO-OP=0 TOTAL=8

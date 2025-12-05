@@ -6,10 +6,12 @@ WORKDIR /app
 COPY requirements.txt .
 RUN pip install --no-cache-dir -r requirements.txt
 
+
 # Kopiera projektfiler
 COPY load_job_ads_dlt.py .
-COPY defs.py .
+COPY dagster_backup.py .
 COPY job_ads_dbt/ ./job_ads_dbt/
+RUN rm -rf job_ads_dbt/target
 
 # Skapa dagster home
 RUN mkdir -p /app/dagster_home
@@ -18,4 +20,4 @@ ENV DAGSTER_HOME=/app/dagster_home
 EXPOSE 3000
 
 # Starta Dagster webserver
-CMD ["dagster", "dev", "-f", "defs.py", "-h", "0.0.0.0", "-p", "3000"]
+CMD ["dagster", "dev", "-f", "dagster_backup.py", "-h", "0.0.0.0", "-p", "3000"]

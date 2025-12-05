@@ -1,10 +1,10 @@
 -- Staging: Kombinera alla jobbområden till en tabell
 WITH all_jobs AS (
-    SELECT * FROM {{ source('job_ads_dataset', 'job_ads_data') }}
+    SELECT * FROM {{ source('job_ads_dataset', 'job_ads_hotell_restaurang') }}
     UNION ALL
-    SELECT * FROM {{ source('job_ads_dataset', 'job_ads_hr') }}
+    SELECT * FROM {{ source('job_ads_dataset', 'job_ads_transport') }}
     UNION ALL
-    SELECT * FROM {{ source('job_ads_dataset', 'job_ads_ekonomi') }}
+    SELECT * FROM {{ source('job_ads_dataset', 'job_ads_f_rs_ljning') }}
 )
 
 SELECT

@@ -6,12 +6,12 @@ services:
     build:
       context: .
       dockerfile: Dockerfile.pipeline # Använd din filnamn
+    platform: linux/amd64
     ports:
       - "3000:3000"
-    image: crhranalyticsdev.azurecr.io/hr-pipeline:latest
+    image: de24contain24.azurecr.io/hr-pipeline:latest
     environment:
-      - DUCKDB_PATH=/data_warehouse/job_ads.duckdb
-      - DBT_PROFILES_DIR=/pipeline/data_transformation
+      - DUCKDB_PATH=/data_warehouse/job_ads_pipeline.duckdb
     volumes:
       - ./data_warehouse:/data_warehouse # För att spara DuckDB-filen
 
@@ -20,8 +20,11 @@ services:
     build:
       context: .
       dockerfile: Dockerfile.dashboard # Använd din filnamn
+    platform: linux/amd64
     ports:
       - "8501:8501"
-    image: de24contain24.azurecr.io
+    image: de24contain24.azurecr.io/dashboard:latest
+    environment:
+      - DUCKDB_PATH=/mnt/data/job_ads_pipeline.duckdb
     volumes:
       - ./data_warehouse:/mnt/data:ro # Monterar volymen i läsläge

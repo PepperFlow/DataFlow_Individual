@@ -1,0 +1,20 @@
+# Exclude dbt artifacts
+**/target/
+**/dbt_packages/
+**/logs/
+
+# Exclude local database files
+*.duckdb
+*.duckdb.wal
+*.tmp
+
+# Exclude python artifacts
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.env
+.DS_Store

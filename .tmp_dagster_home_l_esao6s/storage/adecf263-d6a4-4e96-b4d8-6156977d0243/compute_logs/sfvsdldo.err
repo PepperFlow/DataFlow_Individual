@@ -1,0 +1,15 @@
+[32m2025-12-03 16:38:12 +0100[0m - dagster - [34mDEBUG[0m - __ASSET_JOB - adecf263-d6a4-4e96-b4d8-6156977d0243 - 6148 - LOGS_CAPTURED - Started capturing logs in process (pid: 6148).
+[32m2025-12-03 16:38:12 +0100[0m - dagster - [34mDEBUG[0m - __ASSET_JOB - adecf263-d6a4-4e96-b4d8-6156977d0243 - 6148 - job_ads_raw_data - STEP_START - Started execution of step "job_ads_raw_data".
+[32m2025-12-03 16:38:12 +0100[0m - dagster - [34mINFO[0m - __ASSET_JOB - adecf263-d6a4-4e96-b4d8-6156977d0243 - job_ads_raw_data - Starting DLT pipeline...
+[32m2025-12-03 16:38:17 +0100[0m - dagster - [34mINFO[0m - __ASSET_JOB - adecf263-d6a4-4e96-b4d8-6156977d0243 - job_ads_raw_data - Hämtar annonser för: hotell restaurang
+Hämtar annonser för: transport
+Hämtar annonser för: försäljning
+DLT-körning klar. Fil: job_ads_pipeline.duckdb
+
+[32m2025-12-03 16:38:17 +0100[0m - dagster - [34mDEBUG[0m - __ASSET_JOB - adecf263-d6a4-4e96-b4d8-6156977d0243 - 6148 - job_ads_raw_data - STEP_OUTPUT - Yielded output "job_ads_dataset__job_ads_hotell_restaurang" of type "Nothing". (Type check passed).
+[32m2025-12-03 16:38:17 +0100[0m - dagster - [34mDEBUG[0m - __ASSET_JOB - adecf263-d6a4-4e96-b4d8-6156977d0243 - 6148 - job_ads_raw_data - ASSET_MATERIALIZATION - Materialized value job_ads_dataset job_ads_hotell_restaurang.
+[32m2025-12-03 16:38:17 +0100[0m - dagster - [34mDEBUG[0m - __ASSET_JOB - adecf263-d6a4-4e96-b4d8-6156977d0243 - 6148 - job_ads_raw_data - STEP_OUTPUT - Yielded output "job_ads_dataset__job_ads_transport" of type "Nothing". (Type check passed).
+[32m2025-12-03 16:38:17 +0100[0m - dagster - [34mDEBUG[0m - __ASSET_JOB - adecf263-d6a4-4e96-b4d8-6156977d0243 - 6148 - job_ads_raw_data - ASSET_MATERIALIZATION - Materialized value job_ads_dataset job_ads_transport.
+[32m2025-12-03 16:38:17 +0100[0m - dagster - [34mDEBUG[0m - __ASSET_JOB - adecf263-d6a4-4e96-b4d8-6156977d0243 - 6148 - job_ads_raw_data - STEP_OUTPUT - Yielded output "job_ads_dataset__job_ads_f_rs_ljning" of type "Nothing". (Type check passed).
+[32m2025-12-03 16:38:17 +0100[0m - dagster - [34mDEBUG[0m - __ASSET_JOB - adecf263-d6a4-4e96-b4d8-6156977d0243 - 6148 - job_ads_raw_data - ASSET_MATERIALIZATION - Materialized value job_ads_dataset job_ads_f_rs_ljning.
+[32m2025-12-03 16:38:17 +0100[0m - dagster - [34mDEBUG[0m - __ASSET_JOB - adecf263-d6a4-4e96-b4d8-6156977d0243 - 6148 - job_ads_raw_data - STEP_SUCCESS - Finished execution of step "job_ads_raw_data" in 5.72s.
